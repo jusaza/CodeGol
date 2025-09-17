@@ -138,7 +138,7 @@ create table detalles_asiste (
   tipo_asistencia enum('asiste','inasiste','llegada tarde') not null comment 'tipo de asistencia registrada',
   justificacion varchar(100) default null comment 'explicación si no asistió o llegó tarde',
   observaciones varchar(100) null comment 'notas u observaciones',
-  id_matricula tinyint unsigned not null comment 'jugador que asistió o no',
+  id_matricula tinyint unsigned not null comment 'jugaador que asistió o no',
   id_entrenamiento tinyint unsigned not null comment 'entrenamiento relacionado',
   constraint lf_asisjugador foreign key (id_matricula) references matricula (id_matricula),
   constraint lf_asisentrena foreign key (id_entrenamiento) references entrenamiento(id_entrenamiento)
